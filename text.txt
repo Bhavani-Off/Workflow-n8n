@@ -1,0 +1,29 @@
+Madb panel is not working. I couldn't login this application.
+
+
+I am unable to open the MADB application. The app keeps loading and then closes automatically. I have tried restarting my mobile, but the problem still exists.
+
+I transferred Rs.5000 through the Auto transfer application. The amount was deducted from my bank account, but the transaction shows failed. The receiver has not received the money. Please resolve this urgently.
+
+
+I am trying to log in to my BUlkpayment account, but I am not receiving the OTP on my registered mobile number.
+
+My Auto transfer money transfer has been pending for more than 30 minutes. The transaction status is not updating. Please check the transaction.
+
+
+I am getting an invalid credentials error even though I am entering the correct username and password in the OkDollar application.
+
+
+I scanned the merchant QR code using MMQR, but the payment fails with a server error. I cannot complete the payment.
+
+Otp is not receiving
+
+
+Expected workflow results
+Customer problem	    Expected_priority	Email
+App not opening	            High	        Yes
+Payment deducted, failed	High	        Yes
+OTP not received        	Medium	        No
+Transfer pending	        High	        Yes
+Login issue	                Medium	        No
+QR payment failure	        High	        Yes
